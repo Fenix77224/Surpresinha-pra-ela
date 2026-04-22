@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surpresa 🎁</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      color: #333;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #e63950;
+    }
+
+    .card {
+      display: none;
+      margin-top: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      animation: aparecer 0.5s ease;
+    }
+
+    .musica-btn {
+      display: none;
+    }
+
+    @keyframes aparecer {
+      from {
+        transform: scale(0.8);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <button onclick="mostrarSurpresa()">Clique aqui para abrir a surpresa 🎁</button>
+
+    <div class="card" id="surpresa">
+      <h1>🎉 Feliz Aniversário 🎉</h1>
+      <p>
+        Evelyn Mayara Rodríguez Reolon,<br><br>
+
+        Hoje é o seu dia, e mesmo estando longe, eu queria que você sentisse o quanto você é importante pra mim.<br><br>
+
+        Você não é só uma amiga… você é a minha melhor amiga, alguém que eu levo comigo todos os dias, mesmo à distância.<br><br>
+
+        Eu desejo de verdade que seus 17 anos sejam incríveis, cheios de momentos bons, conquistas e felicidade.<br><br>
+
+        Obrigado por existir e por fazer parte da minha vida. 💖<br><br>
+
+        Nunca esquece que eu tô aqui, sempre.<br><br>
+
+        💫 Feliz aniversário 💫
+      </p>
+
+      <!-- botão da música -->
+      <a href="https://youtu.be/0KfH6pM5Q6E" target="_blank">
+        <button class="musica-btn" id="botaoMusica">
+          🎶 Nossa Música
+        </button>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function mostrarSurpresa() {
+      // som de estrela ✨
+      const som = new Audio("https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8b4f3c7b2.mp3?filename=magic-sparkle-6002.mp3");
+      som.play();
+
+      // mostrar carta
+      document.getElementById("surpresa").style.display = "block";
+
+      // mostrar botão da música
+      document.getElementById("botaoMusica").style.display = "inline-block";
+    }
+  </script>
+
+</body>
+</html>
